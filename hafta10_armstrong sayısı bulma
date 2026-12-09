@@ -1,0 +1,11 @@
+for i in range(1,10):
+
+    for a in range(0,10):
+
+        for b in range(0,10):
+            #print(i,a, b)
+        
+            asil = (i**3+a**3+b**3)
+            asiltoplam = (i*100+a*10+b)
+            if asil == asiltoplam:
+                print(asiltoplam)
