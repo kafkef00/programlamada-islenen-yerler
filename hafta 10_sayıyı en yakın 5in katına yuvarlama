@@ -1,0 +1,27 @@
+
+
+
+while True:
+    sayi = int(input("bir sayı gir en yakın 5in katına yuvarlıcam"))
+
+
+    if sayi % 5 < 3:
+        if sayi % 5 ==2:
+            print(sayi-2)
+        elif sayi % 5 == 1:
+            print(sayi-1)
+        else:
+           print(sayi)
+    elif sayi % 5 >= 3:
+        if sayi % 5 == 3:
+            print(sayi+2)
+        else:
+            print(sayi+1)
+
+    else:
+        print("hatalı girdi, tekrar dene ")
+        continue
+
+
+            
+
