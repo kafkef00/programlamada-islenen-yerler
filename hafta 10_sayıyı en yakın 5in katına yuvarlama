@@ -23,5 +23,12 @@ while True:
         continue
 
 
-            
-
+#bunu hoca yazdı            
+while True:
+    a = int(input("sayı gir = "))
+    if a % 5 == 0:
+        print(a)
+    else:
+        a = ((a//5)+1)*5
+        print(a)
+        continue
