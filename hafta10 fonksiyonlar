@@ -1,0 +1,18 @@
+rpim = 5*2
+
+def SayiyiBesinKatinaYuvarlama():
+    carpim = 5*3
+    print(carpim)
+
+SayiyiBesinKatinaYuvarlama()
+print(carpim)
+
+
+
+def BiTaneFonksiyon(degisken):
+    degisken2 = degisken // 5
+    print(degisken2)
+
+BiTaneFonksiyon(17)
+
+BiTaneFonksiyon(degisken=26)
