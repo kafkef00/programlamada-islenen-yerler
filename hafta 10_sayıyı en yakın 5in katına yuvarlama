@@ -1,6 +1,6 @@
 
 
-
+#bunları kendim yazdım
 while True:
     sayi = int(input("bir sayı gir en yakın 5in katına yuvarlıcam"))
 
